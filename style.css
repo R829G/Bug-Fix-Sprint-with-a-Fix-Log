@@ -19,6 +19,7 @@ html {
   line-height: 1.55;
 }
 body { margin: 0; background: var(--sand); }
+overflow-x:hidden;
 img { max-width: 100%; }
 a { color: var(--plum-2); }
 .small { font-size: .9rem; color: var(--muted); }
