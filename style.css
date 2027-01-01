@@ -122,7 +122,7 @@ table.fares { width: 100%; border-collapse: collapse; background: #fff; }
 .site-footer .inner { max-width: 64rem; margin: 0 auto; padding: 1rem; font-size: .9rem; }
 
 /* Phones */
-@media (max-width: 700px) {
+@media (max-width: 360px) {
   .nav-toggle { display: none; }
   .header-inner { position: relative; }
   #site-menu {
