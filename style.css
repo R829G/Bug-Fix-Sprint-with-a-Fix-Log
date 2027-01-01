@@ -123,7 +123,7 @@ table.fares { width: 100%; border-collapse: collapse; background: #fff; }
 
 /* Phones */
 @media (max-width: 700px) {
-  .nav-toggle { display: inline-block; }
+  .nav-toggle { display: none; }
   .header-inner { position: relative; }
   nav .menu {
     display: none !important; position: absolute; left: 0; right: 0; top: 100%;
