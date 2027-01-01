@@ -5,5 +5,5 @@ var menu = document.querySelector('#site-menu');
 toggle.addEventListener('click', function () {
   var open = toggle.getAttribute('aria-expanded') === 'true';
   toggle.setAttribute('aria-expanded', String(!open));
-  menu.classList.toggle('!open', !open);
+  menu.classList.toggle('!open', open);
 });
