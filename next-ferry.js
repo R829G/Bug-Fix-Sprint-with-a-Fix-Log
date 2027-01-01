@@ -35,7 +35,7 @@ function show(id, total) {
 }
 
 function update() {
-  var now = new Date();
+  var now = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Kolkata"}));
   var day = now.getDay(); // 0 = Sunday
   var nowMinutes = now.getHours() * 60 + now.getMinutes();
 
