@@ -43,7 +43,7 @@ a { color: var(--plum-2); }
 .page { overflow: hidden; }
 
 /* Header */
-.site-header { position: sticky; top: 0; z-index: 10; background: var(--plum); color: #fff; }
+.site-header { position: sticky; top: 0; z-index: 100; background: var(--plum); color: #fff; }
 .header-inner {
   max-width: 64rem; margin: 0 auto; padding: .6rem 1rem;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
