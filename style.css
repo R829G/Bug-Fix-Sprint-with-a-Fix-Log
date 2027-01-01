@@ -126,7 +126,7 @@ table.fares { width: 100%; border-collapse: collapse; background: #fff; }
   .nav-toggle { display: inline-block; }
   .header-inner { position: relative; }
   nav .menu {
-    display: none; position: absolute; left: 0; right: 0; top: 100%;
+    display: none !important; position: absolute; left: 0; right: 0; top: 100%;
     flex-direction: column; gap: 0; padding: .25rem 1rem 1rem; background: var(--plum);
   }
   nav .menu.is-open { display: flex; }
