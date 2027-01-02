@@ -72,9 +72,9 @@ h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.2; margin: 1rem 0 .5r
 
 /* Status badges */
 .badge { display: inline-block; padding: .1rem .6rem; border-radius: 999px; font-size: .85rem; font-weight: 600; vertical-align: middle; }
-.badge.ok { background: var(--ok); color:#0F0 ; }
-.badge.delayed { background: var(--warn); color:#FF0 ; }
-.badge.cancelled { background: var(--bad); color:#F00; }
+.badge.ok { background:  color:#0F0 ; }
+.badge.delayed { background:  color:#FF0 ; }
+.badge.cancelled { background: color:#F00; }
 
 .status-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
 .status-list li {
